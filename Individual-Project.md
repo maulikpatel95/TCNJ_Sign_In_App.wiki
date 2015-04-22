@@ -9,4 +9,4 @@ Due to time constraints for the semester, the database to store the visitor data
 
 Future work with this project include integrating Google maps that will potentially use the first three digit codes of the user's phone number and determine the area code region and plot it to the map to determine which regions new potential students are coming from to visit TCNJ.  Another possible future project would be to connect the app to multiple tablets.  Currently app is only designed to work on one tablet.  A future project would connect the app to a central database where all information would be stored.  Therefore, it would allow multiple tablets to be put to use at the same time and increase efficency. 
 
-The project can be downloaded on Github and run on an Android Tablet.  Due to sizing issues, phones are not recommended as it is designed to be used on tablets
+The project can be downloaded on Github and run on an Android Tablet.  Due to sizing issues, phones are not recommended as it is designed to be used on tablets.  Java classes can be found at TCNJ_Sign_In_App/app/src/main/res
