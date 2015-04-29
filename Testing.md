@@ -65,8 +65,8 @@ The project will have no rogue buttons. Every widget on the
 screen will have a purpose and action. All button will perform an action and all
 TextViews and EditText widgets will have interactions with the user. The Visitor list
 will be displayed in a way that will be presentable to the user.
-4. Yield ClosureOnce-
-The user submits information and all text fields have been
+4. Yield Closure-
+Once the user submits information and all text fields have been
 submitted a confirmation message will be displayed stating that the user has been
 successfully signed in. If there are one or more text fields left empty, a message will
 be displayed stating that all fields must be filled. In the end, the user will know when
