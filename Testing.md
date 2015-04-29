@@ -50,43 +50,43 @@ improvement.
 
 Eight Golden Rules of User Interface design
 
-1. Consistency
+1. Consistency-
 The mobile application will provide consistency throughout the
 application. The Visitor signin
 class will provide proper and organized spacing within
 each of the text fields so they are not on top of each other. The list that returns all
 visitor information will be aligned horizontally in order to become organized.
-2. Shortcuts
+2. Shortcuts-
 The mobile app will be simple and provide shortcuts for all users
 regardless of age. The Visitor sign in page will allow the user to reroute back to the
 home screen without potential problems allowing for easy access.
-3. Informative Feedback
+3. Informative Feedback-
 The project will have no rogue buttons. Every widget on the
 screen will have a purpose and action. All button will perform an action and all
 TextViews and EditText widgets will have interactions with the user. The Visitor list
 will be displayed in a way that will be presentable to the user.
-4. Yield ClosureOnce
+4. Yield ClosureOnce-
 The user submits information and all text fields have been
 submitted a confirmation message will be displayed stating that the user has been
 successfully signed in. If there are one or more text fields left empty, a message will
 be displayed stating that all fields must be filled. In the end, the user will know when
 the signin
 process has ended.
-5. Handle Errors
+5. Handle Errors-
 The Signin app will be able to handle all internal errors as well as
 potential user errors. If there are empty text fields when the user submits his/her
 information, a message will appear informing the user to fill all fields. When faculty
 attempt to sign into the faculty page, if the wrong password has been entered, instead
 of crashing, a Toast message will show onto the screen stating that the wrong
 password was entered.
-6. Easy Reversal of Actions
+6. Easy Reversal of Actions-
 If the user spells information incorrectly, they be allowed to
 fix their mistakes by reinitializing
 the keyboard.
-7. Internal locus of control
+7. Internal locus of control-
 There will be no surprises to the user. All aspects of the
 project will perform as expected. There will be no rogue functions that come into play.
-8. Short term memory load
+8. Short term memory load-
 While navigating through different pages, the user will not
 be required to remember any information from other pages. Everything the user
 needs will be available on the current page.
