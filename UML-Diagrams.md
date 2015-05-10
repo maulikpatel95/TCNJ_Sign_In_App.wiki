@@ -1,0 +1,1 @@
+[Use Case](https://www.lucidchart.com/documents/edit/0d5b7254-00eb-4784-86bb-700e43f868c7)
